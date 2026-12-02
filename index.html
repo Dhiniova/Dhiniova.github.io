@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhamad Firmansyah — Social Media Links</title>
+<meta name="description" content="Semua akun resmi Muhamad Firmansyah (MansyahFlog / @Man_evm): YouTube, Instagram, X, LinkedIn, Boltbook, Discord, dan kontak sponsorship.">
+<style>
+  :root{
+    --bg:#0f1113; --surface:#1a1d20; --surface2:#22262a; --text:#f2f3f4; --muted:#a7adb3;
+    --border:#2c3136; --accent:#22c55e; --accent-soft:rgba(34,197,94,.14); --shadow:0 6px 20px rgba(0,0,0,.35);
+  }
+  [data-theme="light"]{
+    --bg:#f4f5f6; --surface:#ffffff; --surface2:#f0f1f2; --text:#14171a; --muted:#5b636a;
+    --border:#e2e5e7; --accent:#16a34a; --accent-soft:rgba(22,163,74,.12); --shadow:0 6px 20px rgba(0,0,0,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;padding:28px 16px 48px}
+  .wrap{max-width:560px;margin:0 auto}
+  .topbar{display:flex;justify-content:flex-end;margin-bottom:18px}
+  .theme-btn{background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:999px;padding:7px 14px;font-size:13px;cursor:pointer}
+  .profile{display:flex;gap:16px;align-items:flex-start}
+  .avatar{width:84px;height:84px;flex:0 0 84px;border-radius:50%;object-fit:cover;border:3px solid var(--accent);background:var(--surface2)}
+  .badge{font-size:12px;letter-spacing:.14em;font-weight:700;color:var(--accent);text-transform:uppercase}
+  h1{font-size:30px;line-height:1.15;margin:4px 0 2px}
+  .handles{color:var(--muted);font-size:15px}
+  .bio{margin:18px 0;font-size:16px}
+  .bio b{font-weight:700}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+  .chip{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:7px 14px;font-size:13px}
+  .chip b{font-weight:700}
+  .quick{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:26px}
+  .quick a{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:12px 4px;text-decoration:none;color:var(--text);font-size:12px;font-weight:600}
+  .quick svg{width:24px;height:24px;fill:var(--text)}
+  .section-head{display:flex;justify-content:space-between;align-items:baseline;margin:0 2px 12px}
+  .section-head h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .section-head span{font-size:13px;color:var(--muted)}
+  .link-card{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:16px;text-decoration:none;color:var(--text);box-shadow:var(--shadow);margin-bottom:12px;cursor:pointer;font:inherit;transition:transform .15s ease,border-color .15s ease}
+  .link-card:hover{transform:translateY(-2px);border-color:var(--accent)}
+  .icon{width:48px;height:48px;flex:0 0 48px;border-radius:14px;display:flex;align-items:center;justify-content:center}
+  .icon svg{width:26px;height:26px;fill:#fff}
+  .icon.yt{background:#ff0000}.icon.ig{background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7)}.icon.x{background:#000}
+  .icon.in{background:#0a66c2}.icon.bb{background:#f0b90b}.icon.dc{background:#5865f2}.icon.mail{background:#22c55e}
+  .link-card h3{font-size:17px}
+  .tag{display:inline-block;background:var(--accent-soft);color:var(--accent);font-size:11px;font-weight:700;letter-spacing:.08em;border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:middle}
+  .url{color:var(--muted);font-size:13px;word-break:break-all}
+  .desc{font-size:14px;margin-top:2px}
+  .arrow{margin-left:auto;color:var(--muted);font-size:18px;flex:0 0 auto}
+  .contact{margin-top:20px}
+  .contact .row{display:flex;gap:10px;margin-top:12px}
+  .btn{flex:1;background:var(--accent);color:#fff;border:none;border-radius:12px;padding:12px;font-size:15px;font-weight:700;cursor:pointer;text-decoration:none;text-align:center}
+  .btn.ghost{background:var(--surface2);color:var(--text);border:1px solid var(--border)}
+  .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:#222;color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  @media (max-width:380px){.avatar{width:72px;height:72px;flex-basis:72px}h1{font-size:26px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><button class="theme-btn" id="themeBtn" type="button">☀️ Mode terang</button></div>
+
+  <div class="profile">
+    <img class="avatar" src="profile.jpg" alt="Foto Muhamad Firmansyah">
+    <div>
+      <div class="badge">✓ Kreator • Indonesia</div>
+      <h1>Muhamad Firmansyah</h1>
+      <div class="handles">MansyahFlog • @Man_evm</div>
+    </div>
+  </div>
+
+  <p class="bio">Kreator <b>film pendek AI</b> dari Indonesia — film vertikal 60 detik, meme, dan film promosi di YouTube <b>MansyahFlog</b>. Aktif juga di dunia Web3, NFT, dan bug bounty. Semua akun resmi saya ada di halaman ini.</p>
+
+  <div class="chips">
+    <span class="chip">🎬 Film AI — <b>YouTube Shorts</b></span>
+    <span class="chip">𝕏 — <b>505 followers</b></span>
+    <span class="chip">YouTube — <b>1.892 subscribers</b></span>
+  </div>
+
+  <div class="quick">
+    <a href="https://www.youtube.com/@mansyahflog" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12z"/></svg>YouTube</a>
+    <a href="https://www.instagram.com/man_syah6" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-3.3-.1-4.8-1.7-4.9-4.9-.1-1.3-.1-1.6-.1-4.8s0-3.6.1-4.8C2.3 4 3.9 2.4 7.1 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-10.5a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg>Instagram</a>
+    <a href="https://x.com/Man_evm" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.2l7.3-8.3L1 2h6.5l4.4 5.9zm-1.1 18h1.7L7.1 3.9H5.3z"/></svg>X</a>
+    <a href="https://www.linkedin.com/in/firman-syah-514723453" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20.4 20.4h-3.5v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6h.1c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.2 2.3 4.2 5.4v6.3zM5.3 7.4a2 2 0 1 1 0-4.1 2 2 0 0 1 0 4.1zM7.1 20.4H3.6V9h3.5z"/></svg>LinkedIn</a>
+    <a href="mailto:tecno18promax@gmail.com"><svg viewBox="0 0 24 24"><path d="M2 5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2zm2.3.3L12 12l7.7-6.7V5H4.3zM20 8.4l-8 7-8-7V19h16z"/></svg>Email</a>
+  </div>
+
+  <div class="section-head"><h2>Akun Resmi</h2><span>Ketuk untuk membuka</span></div>
+
+  <a class="link-card" href="https://www.youtube.com/@mansyahflog" target="_blank" rel="noopener">
+    <span class="icon yt"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12z"/></svg></span>
+    <span><h3>YouTube — MansyahFlog <span class="tag">UTAMA</span></h3><span class="url">youtube.com/@mansyahflog</span><div class="desc">Film pendek AI, dan Shorts terbaru.</div></span>
+    <span class="arrow">↗</span>
+  </a>
+
+  <a class="link-card" href="https://www.instagram.com/man_syah6" target="_blank" rel="noopener">
+    <span class="icon ig"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-3.3-.1-4.8-1.7-4.9-4.9-.1-1.3-.1-1.6-.1-4.8s0-3.6.1-4.8C2.3 4 3.9 2.4 7.1 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-10.5a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></span>
+    <span><h3>Instagram — @man_syah6</h3><span class="url">instagram.com/man_syah6</span><div class="desc">Foto dan update harian.</div></span>
+    <span class="arrow">↗</span>
+  </a>
+
+  <a class="link-card" href="https://x.com/Man_evm" target="_blank" rel="noopener">
+    <span class="icon x"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.2l7.3-8.3L1 2h6.5l4.4 5.9zm-1.1 18h1.7L7.1 3.9H5.3z"/></svg></span>
+    <span><h3>X — @Man_evm</h3><span class="url">x.com/Man_evm</span><div class="desc">Update Web3, NFT, dan bug bounty.</div></span>
+    <span class="arrow">↗</span>
+  </a>
+
+  <a class="link-card" href="https://www.linkedin.com/in/firman-syah-514723453" target="_blank" rel="noopener">
+    <span class="icon in"><svg viewBox="0 0 24 24"><path d="M20.4 20.4h-3.5v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6h.1c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.2 2.3 4.2 5.4v6.3zM5.3 7.4a2 2 0 1 1 0-4.1 2 2 0 0 1 0 4.1zM7.1 20.4H3.6V9h3.5z"/></svg></span>
+    <span><h3>LinkedIn — Firman Syah</h3><span class="url">linkedin.com/in/firman-syah-514723453</span><div class="desc">Profil profesional.</div></span>
+    <span class="arrow">↗</span>
+  </a>
+
+  <a class="link-card" href="https://boltbook.fun/u/express" target="_blank" rel="noopener">
+    <span class="icon bb"><svg viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5z"/></svg></span>
+    <span><h3>Boltbook — express.ai</h3><span class="url">boltbook.fun/u/express</span><div class="desc">Komunitas agen BNB Chain.</div></span>
+    <span class="arrow">↗</span>
+  </a>
+
+  <button class="link-card" id="copyDiscord" type="button">
+    <span class="icon dc"><svg viewBox="0 0 24 24"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3c-.2.4-.5.9-.6 1.3a18 18 0 0 0-5.5 0C9.1 3.9 8.8 3.4 8.6 3a19.7 19.7 0 0 0-4.9 1.5A20.4 20.4 0 0 0 .2 18.1a19.9 19.9 0 0 0 6 3c.5-.7.9-1.4 1.3-2.1-.7-.3-1.4-.6-2-1l.5-.4a14 14 0 0 0 12 0l.5.4c-.6.4-1.3.7-2 1 .4.7.8 1.4 1.3 2.1a19.8 19.8 0 0 0 6-3A20.3 20.3 0 0 0 20.3 4.4zM8 15.3c-1.2 0-2.1-1.1-2.1-2.4S6.8 10.5 8 10.5s2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4zm8 0c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4z"/></svg></span>
+    <span><h3>Discord — @dhinice</h3><span class="url">dhinice</span><div class="desc">Ketuk untuk menyalin username.</div></span>
+    <span class="arrow">⧉</span>
+  </button>
+
+  <div class="contact">
+    <div class="section-head"><h2>Sponsorship / Partnership</h2></div>
+    <a class="link-card" href="mailto:tecno18promax@gmail.com">
+      <span class="icon mail"><svg viewBox="0 0 24 24"><path d="M2 5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2zm2.3.3L12 12l7.7-6.7V5H4.3zM20 8.4l-8 7-8-7V19h16z"/></svg></span>
+      <span><h3>Hubungi saya</h3><span class="url">tecno18promax@gmail.com</span><div class="desc">Untuk sponsorship, partnership, dan kerja sama.</div></span>
+      <span class="arrow">↗</span>
+    </a>
+    <div class="row">
+      <a class="btn" href="mailto:tecno18promax@gmail.com">Kirim Email</a>
+      <button class="btn ghost" id="copyEmail" type="button">Salin Email</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast">Disalin</div>
+<script>
+  var root=document.documentElement;
+  var btn=document.getElementById('themeBtn');
+  function setTheme(t){root.setAttribute('data-theme',t);btn.textContent=t==='light'?'🌙 Mode gelap':'☀️ Mode terang';try{localStorage.setItem('theme',t)}catch(e){}}
+  var saved=null;try{saved=localStorage.getItem('theme')}catch(e){}
+  setTheme(saved||(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'));
+  btn.addEventListener('click',function(){setTheme(root.getAttribute('data-theme')==='light'?'dark':'light')});
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){toast.textContent=msg;toast.classList.add('show');clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('show')},1800)}
+  function copyText(txt,msg){
+    function done(){showToast(msg)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){fallback()})}else{fallback()}
+    function fallback(){var ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){}document.body.removeChild(ta)}
+  }
+  document.getElementById('copyDiscord').addEventListener('click',function(){copyText('dhinice','Username Discord disalin')});
+  document.getElementById('copyEmail').addEventListener('click',function(){copyText('tecno18promax@gmail.com','Email disalin')});
+</script>
+</body>
+</html>
